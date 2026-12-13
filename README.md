@@ -1,7 +1,7 @@
 # Justin - AI Engineer | Prompt Engineer | ML Engineer | AI Manager
 
 Focus: **AI & Process Automation**, **Data Pipelines**, and **Local-First Systems** in Python and TypeScript.
-The three public showcases below combine deterministic-first routing, strict schema contracts, local Ollama inference, and verifiable governance.
+The public showcases below combine deterministic-first routing, strict schema contracts, local Ollama inference, and verifiable governance.
 
 ---
 
