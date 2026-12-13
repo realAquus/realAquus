@@ -7,7 +7,7 @@ The public showcases below combine deterministic-first routing, strict schema co
 
 ## Featured Showcases
 
-### 1. ProcessGate-AI - Hybrid B2B Invoice Processing Gate
+### 1. ProcessGate - Hybrid B2B Invoice Processing Gate
 
 > **Repository:** [**realAquus/ProcessGate-AI-showcase**](https://github.com/realAquus/ProcessGate-AI-showcase)
 
@@ -31,7 +31,7 @@ Sending every incoming B2B invoice directly to a cloud LLM creates avoidable tok
 
 ---
 
-### 2. FlowForge Local - Code-First Workflow & API Automation Engine
+### 2. FlowForge - Code-First Workflow & API Automation Engine
 
 > **Repository:** [**realAquus/FlowForge-showcase**](https://github.com/realAquus/FlowForge-showcase)
 
